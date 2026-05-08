@@ -1,0 +1,11 @@
+{
+	"id": "obsidian-feishu-sync",
+	"name": "Feishu Sync",
+	"version": "2.0.0",
+	"minAppVersion": "1.9.12",
+	"description": "Two-way smart sync between Obsidian notes and Feishu (Lark) Docs. Auto-detects whether to update / create / skip; supports recursive folder mirroring; in-place overwrite preserves doc URL. 智能同步 Obsidian 与飞书云文档，自动判定更新/新建/跳过，支持文件夹镜像与原位覆写。",
+	"author": "cedar (forked from xigua)",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
